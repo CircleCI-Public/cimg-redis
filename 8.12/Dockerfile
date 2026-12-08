@@ -10,7 +10,7 @@ FROM cimg/base:2026.11-26.04
 
 LABEL maintainer="CircleCI Execution Team <eng-execution@circleci.com>"
 
-ENV REDIS_VERSION=8.12.0
+ENV REDIS_VERSION=8.12.1
 
 USER root
 
