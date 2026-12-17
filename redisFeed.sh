@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+echo "Automated Redis updates are paused"
+exit 0
+
 vers=()
 
 # N.B. A bad tag of 7.99.3 was added to the release atom feed (it's actually a release version of
